@@ -1,12 +1,10 @@
 {
-  "name": "next-forge",
+  "name": "webora-forge",
   "version": "3.3.8",
   "bin": {
     "next-forge": "dist/index.js"
   },
-  "files": [
-    "dist/index.js"
-  ],
+  "files": ["dist/index.js"],
   "scripts": {
     "build": "turbo build",
     "dev": "turbo dev",
@@ -36,14 +34,11 @@
   "engines": {
     "node": ">=18"
   },
-  "packageManager": "bun@1.1.43",
+  "packageManager": "bun@1.2.5",
   "dependencies": {
     "@clack/prompts": "^0.10.0",
     "commander": "^13.1.0"
   },
   "type": "module",
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ]
+  "workspaces": ["apps/*", "packages/*"]
 }
